@@ -8,8 +8,8 @@ compose-bom = "2025.02.00"
 play-services-ads = "23.6.0"
 
 # Build SDK
-app-build-compileSDKVersion = "35"
-app-build-targetSDK = "35"
+app-build-compileSDKVersion = "36"
+app-build-targetSDK = "36"
 app-build-minimumSDK = "26"
 app-build-javaVersion = "VERSION_17"
 app-build-kotlinJVMTarget = "17"
